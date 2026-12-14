@@ -1,0 +1,80 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #182233;
+    color: white;
+    margin: 0;
+}
+
+header {
+    background-color: #101827;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: lightblue;
+}
+
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+#home {
+    background-color: #263750;
+    padding: 60px;
+}
+
+#home a {
+    color: lightblue;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+article, .game-card {
+    background-color: #263750;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+#search {
+    padding: 10px;
+    width: 80%;
+    max-width: 400px;
+}
+
+#game-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: #101827;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .features, #game-list {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+    }
+}

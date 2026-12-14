@@ -1,0 +1,63 @@
+
+[
+    {
+        "name": "FIFA 26",
+        "genre": "Sports",
+        "playTime": 120,
+        "console": "PS5"
+    },
+    {
+        "name": "GTA V",
+        "genre": "Action",
+        "playTime": 250,
+        "console": "PC"
+    },
+    {
+        "name": "Minecraft",
+        "genre": "Adventure",
+        "playTime": 80,
+        "console": "Xbox"
+    },
+    {
+        "name": "Fortnite",
+        "genre": "Battle Royale",
+        "playTime": 150,
+        "console": "PC"
+    },
+    {
+        "name": "Red Dead Redemption 2",
+        "genre": "Action",
+        "playTime": 200,
+        "console": "PS5"
+    },
+    {
+        "name": "Rocket League",
+        "genre": "Sports",
+        "playTime": 90,
+        "console": "Xbox"
+    },
+    {
+        "name": "Call of Duty",
+        "genre": "Shooter",
+        "playTime": 180,
+        "console": "PS5"
+    },
+    {
+        "name": "Forza Horizon 5",
+        "genre": "Racing",
+        "playTime": 60,
+        "console": "Xbox"
+    },
+    {
+        "name": "God of War",
+        "genre": "Action",
+        "playTime": 45,
+        "console": "PS5"
+    },
+    {
+        "name": "The Sims 4",
+        "genre": "Simulation",
+        "playTime": 100,
+        "console": "PC"
+    }
+]
